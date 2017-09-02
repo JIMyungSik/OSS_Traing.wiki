@@ -7,5 +7,6 @@ uftrace
 ### 사용 언어: 
 C Language
 
-# 프로젝트 구성
+
+# 프로젝트 폴더 구성
 ![](https://github.com/JIMyungSik/OSS_Traing/blob/master/img/%EC%BA%A1%EC%B2%985.JPG)
