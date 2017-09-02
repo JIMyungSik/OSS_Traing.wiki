@@ -10,3 +10,6 @@ C Language
 
 # 프로젝트 폴더 구성
 ![](https://github.com/JIMyungSik/OSS_Traing/blob/master/img/%EC%BA%A1%EC%B2%985.JPG)
+
+#총 라인 수
+![](https://github.com/JIMyungSik/OSS_Traing/blob/master/img/%EC%BA%A1%EC%B2%982.JPG)
